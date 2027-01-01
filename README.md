@@ -26,7 +26,7 @@ Kitui has the most primary schools (1,523). The extracted data is in [`outputs/s
 
 | Source | Used for | Terms |
 |---|---|---|
-| Ministry of Education, Republic of Kenya. *Basic Education Statistical Booklet 2020* | Public and private schools by county | The PDF states no licence. Credited here as the source. |
+| Ministry of Education, Republic of Kenya. [*Basic Education Statistical Booklet 2020*](https://www.education.go.ke/sites/default/files/Docs/The%20Basic%20Education%20Statistical%20Booklet%202020%20%281%29.pdf) | Public and private schools by county | The PDF states no licence, so it is linked here and not included. |
 | Kenya National Bureau of Statistics (2019). [*2019 Kenya Population and Housing Census, Volume I*](https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Volume-1-Population-By-County-And-Sub-County.pdf), Table 2.2 | Population by county | © KNBS 2019. "Extracts may be published if the source is duly acknowledged." |
 | [geoBoundaries](https://www.geoboundaries.org/) gbOpen, KEN ADM1. Original source: RCMRD GeoPortal, Africa GeoPortal | County boundaries | Listed by geoBoundaries as Public Domain |
 
@@ -40,6 +40,8 @@ geoBoundaries citation: Runfola, D. et al. (2020). geoBoundaries: A global datab
 4. Calculate primary schools per 10,000 people and map both measures in GeoPandas, using five groups of roughly equal size.
 
 ## How to run
+
+Download the [education booklet](https://www.education.go.ke/sites/default/files/Docs/The%20Basic%20Education%20Statistical%20Booklet%202020%20%281%29.pdf) from the Ministry of Education (154 pages) and save it as `data/basic_education_statistical_booklet_2020.pdf`. The extracted table is already in `outputs/`, so you only need the PDF to run the notebook.
 
 ```bash
 pip install -r requirements.txt

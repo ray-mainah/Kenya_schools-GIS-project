@@ -19,3 +19,6 @@ Thumbs.db
 *.duckdb
 outputs/*
 !outputs/schools_per_county.csv
+
+# Third-party booklet: download it, see README
+data/*.pdf
