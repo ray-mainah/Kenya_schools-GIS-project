@@ -56,3 +56,7 @@ Run it from the repository folder. The first run downloads DuckDB's spatial exte
 - School counts are for 2020 and population is for 2019.
 - The rate uses total population, not children of primary school age (6 to 13).
 - More schools per person does not mean better access. Schools differ in size, and sparsely populated counties need more, smaller schools. Distance, enrolment and quality are not measured.
+
+## Licence
+
+The code is under the [MIT License](LICENSE). It does not cover third-party data: the education booklet, census figures and county boundaries keep the terms listed under Data.
