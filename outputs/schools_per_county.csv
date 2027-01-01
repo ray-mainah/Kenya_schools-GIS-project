@@ -1,0 +1,424 @@
+county,level,sector,count
+Mombasa,pre-primary,public,93
+Mombasa,pre-primary,private,349
+Mombasa,pre-primary,total,442
+Kwale,pre-primary,public,857
+Kwale,pre-primary,private,318
+Kwale,pre-primary,total,1175
+Kilifi,pre-primary,public,778
+Kilifi,pre-primary,private,784
+Kilifi,pre-primary,total,1562
+Tana River,pre-primary,public,303
+Tana River,pre-primary,private,64
+Tana River,pre-primary,total,367
+Lamu,pre-primary,public,136
+Lamu,pre-primary,private,55
+Lamu,pre-primary,total,191
+Taita Taveta,pre-primary,public,314
+Taita Taveta,pre-primary,private,111
+Taita Taveta,pre-primary,total,425
+Garissa,pre-primary,public,287
+Garissa,pre-primary,private,123
+Garissa,pre-primary,total,410
+Wajir,pre-primary,public,260
+Wajir,pre-primary,private,47
+Wajir,pre-primary,total,307
+Mandera,pre-primary,public,305
+Mandera,pre-primary,private,48
+Mandera,pre-primary,total,353
+Marsabit,pre-primary,public,212
+Marsabit,pre-primary,private,52
+Marsabit,pre-primary,total,264
+Isiolo,pre-primary,public,165
+Isiolo,pre-primary,private,84
+Isiolo,pre-primary,total,249
+Meru,pre-primary,public,750
+Meru,pre-primary,private,430
+Meru,pre-primary,total,1180
+Tharaka Nithi,pre-primary,public,432
+Tharaka Nithi,pre-primary,private,125
+Tharaka Nithi,pre-primary,total,557
+Embu,pre-primary,public,396
+Embu,pre-primary,private,210
+Embu,pre-primary,total,606
+Kitui,pre-primary,public,1874
+Kitui,pre-primary,private,345
+Kitui,pre-primary,total,2219
+Machakos,pre-primary,public,1125
+Machakos,pre-primary,private,2300
+Machakos,pre-primary,total,3425
+Makueni,pre-primary,public,1268
+Makueni,pre-primary,private,204
+Makueni,pre-primary,total,1472
+Nyandarua,pre-primary,public,498
+Nyandarua,pre-primary,private,362
+Nyandarua,pre-primary,total,860
+Nyeri,pre-primary,public,436
+Nyeri,pre-primary,private,171
+Nyeri,pre-primary,total,607
+Kirinyaga,pre-primary,public,198
+Kirinyaga,pre-primary,private,216
+Kirinyaga,pre-primary,total,414
+Murang'a,pre-primary,public,984
+Murang'a,pre-primary,private,984
+Murang'a,pre-primary,total,1968
+Kiambu,pre-primary,public,515
+Kiambu,pre-primary,private,953
+Kiambu,pre-primary,total,1468
+Turkana,pre-primary,public,900
+Turkana,pre-primary,private,42
+Turkana,pre-primary,total,942
+West Pokot,pre-primary,public,550
+West Pokot,pre-primary,private,335
+West Pokot,pre-primary,total,885
+Samburu,pre-primary,public,568
+Samburu,pre-primary,private,48
+Samburu,pre-primary,total,616
+Trans Nzoia,pre-primary,public,299
+Trans Nzoia,pre-primary,private,259
+Trans Nzoia,pre-primary,total,558
+Uasin Gishu,pre-primary,public,596
+Uasin Gishu,pre-primary,private,348
+Uasin Gishu,pre-primary,total,944
+Elgeyo Marakwet,pre-primary,public,506
+Elgeyo Marakwet,pre-primary,private,155
+Elgeyo Marakwet,pre-primary,total,661
+Nandi,pre-primary,public,883
+Nandi,pre-primary,private,359
+Nandi,pre-primary,total,1242
+Baringo,pre-primary,public,1045
+Baringo,pre-primary,private,136
+Baringo,pre-primary,total,1181
+Laikipia,pre-primary,public,428
+Laikipia,pre-primary,private,139
+Laikipia,pre-primary,total,567
+Nakuru,pre-primary,public,949
+Nakuru,pre-primary,private,1455
+Nakuru,pre-primary,total,2404
+Narok,pre-primary,public,941
+Narok,pre-primary,private,258
+Narok,pre-primary,total,1199
+Kajiado,pre-primary,public,651
+Kajiado,pre-primary,private,591
+Kajiado,pre-primary,total,1242
+Kericho,pre-primary,public,792
+Kericho,pre-primary,private,323
+Kericho,pre-primary,total,1115
+Bomet,pre-primary,public,1038
+Bomet,pre-primary,private,376
+Bomet,pre-primary,total,1414
+Kakamega,pre-primary,public,334
+Kakamega,pre-primary,private,262
+Kakamega,pre-primary,total,596
+Vihiga,pre-primary,public,407
+Vihiga,pre-primary,private,140
+Vihiga,pre-primary,total,547
+Bungoma,pre-primary,public,807
+Bungoma,pre-primary,private,790
+Bungoma,pre-primary,total,1597
+Busia,pre-primary,public,456
+Busia,pre-primary,private,546
+Busia,pre-primary,total,1002
+Siaya,pre-primary,public,679
+Siaya,pre-primary,private,473
+Siaya,pre-primary,total,1152
+Kisumu,pre-primary,public,657
+Kisumu,pre-primary,private,550
+Kisumu,pre-primary,total,1207
+Homa Bay,pre-primary,public,881
+Homa Bay,pre-primary,private,536
+Homa Bay,pre-primary,total,1417
+Migori,pre-primary,public,625
+Migori,pre-primary,private,338
+Migori,pre-primary,total,963
+Kisii,pre-primary,public,703
+Kisii,pre-primary,private,424
+Kisii,pre-primary,total,1127
+Nyamira,pre-primary,public,404
+Nyamira,pre-primary,private,161
+Nyamira,pre-primary,total,565
+Nairobi,pre-primary,public,220
+Nairobi,pre-primary,private,768
+Nairobi,pre-primary,total,988
+Mombasa,primary,public,96
+Mombasa,primary,private,390
+Mombasa,primary,total,486
+Kwale,primary,public,415
+Kwale,primary,private,144
+Kwale,primary,total,559
+Kilifi,primary,public,559
+Kilifi,primary,private,236
+Kilifi,primary,total,795
+Tana River,primary,public,177
+Tana River,primary,private,30
+Tana River,primary,total,207
+Lamu,primary,public,110
+Lamu,primary,private,23
+Lamu,primary,total,133
+Taita Taveta,primary,public,217
+Taita Taveta,primary,private,61
+Taita Taveta,primary,total,278
+Garissa,primary,public,217
+Garissa,primary,private,105
+Garissa,primary,total,322
+Wajir,primary,public,271
+Wajir,primary,private,41
+Wajir,primary,total,312
+Mandera,primary,public,297
+Mandera,primary,private,48
+Mandera,primary,total,345
+Marsabit,primary,public,185
+Marsabit,primary,private,44
+Marsabit,primary,total,229
+Isiolo,primary,public,116
+Isiolo,primary,private,44
+Isiolo,primary,total,160
+Meru,primary,public,744
+Meru,primary,private,272
+Meru,primary,total,1016
+Tharaka Nithi,primary,public,435
+Tharaka Nithi,primary,private,110
+Tharaka Nithi,primary,total,545
+Embu,primary,public,386
+Embu,primary,private,133
+Embu,primary,total,519
+Kitui,primary,public,1376
+Kitui,primary,private,147
+Kitui,primary,total,1523
+Machakos,primary,public,856
+Machakos,primary,private,409
+Machakos,primary,total,1265
+Makueni,primary,public,901
+Makueni,primary,private,116
+Makueni,primary,total,1017
+Nyandarua,primary,public,349
+Nyandarua,primary,private,125
+Nyandarua,primary,total,474
+Nyeri,primary,public,388
+Nyeri,primary,private,126
+Nyeri,primary,total,514
+Kirinyaga,primary,public,198
+Kirinyaga,primary,private,151
+Kirinyaga,primary,total,349
+Murang'a,primary,public,513
+Murang'a,primary,private,127
+Murang'a,primary,total,640
+Kiambu,primary,public,456
+Kiambu,primary,private,454
+Kiambu,primary,total,910
+Turkana,primary,public,426
+Turkana,primary,private,45
+Turkana,primary,total,471
+West Pokot,primary,public,666
+West Pokot,primary,private,48
+West Pokot,primary,total,714
+Samburu,primary,public,183
+Samburu,primary,private,22
+Samburu,primary,total,205
+Trans Nzoia,primary,public,382
+Trans Nzoia,primary,private,228
+Trans Nzoia,primary,total,610
+Uasin Gishu,primary,public,490
+Uasin Gishu,primary,private,339
+Uasin Gishu,primary,total,829
+Elgeyo Marakwet,primary,public,403
+Elgeyo Marakwet,primary,private,80
+Elgeyo Marakwet,primary,total,483
+Nandi,primary,public,759
+Nandi,primary,private,168
+Nandi,primary,total,927
+Baringo,primary,public,738
+Baringo,primary,private,108
+Baringo,primary,total,846
+Laikipia,primary,public,292
+Laikipia,primary,private,81
+Laikipia,primary,total,373
+Nakuru,primary,public,727
+Nakuru,primary,private,289
+Nakuru,primary,total,1016
+Narok,primary,public,701
+Narok,primary,private,135
+Narok,primary,total,836
+Kajiado,primary,public,457
+Kajiado,primary,private,222
+Kajiado,primary,total,679
+Kericho,primary,public,563
+Kericho,primary,private,284
+Kericho,primary,total,847
+Bomet,primary,public,678
+Bomet,primary,private,209
+Bomet,primary,total,887
+Kakamega,primary,public,911
+Kakamega,primary,private,217
+Kakamega,primary,total,1128
+Vihiga,primary,public,386
+Vihiga,primary,private,65
+Vihiga,primary,total,451
+Bungoma,primary,public,793
+Bungoma,primary,private,162
+Bungoma,primary,total,955
+Busia,primary,public,447
+Busia,primary,private,131
+Busia,primary,total,578
+Siaya,primary,public,652
+Siaya,primary,private,210
+Siaya,primary,total,862
+Kisumu,primary,public,617
+Kisumu,primary,private,217
+Kisumu,primary,total,834
+Homa Bay,primary,public,879
+Homa Bay,primary,private,174
+Homa Bay,primary,total,1053
+Migori,primary,public,639
+Migori,primary,private,271
+Migori,primary,total,910
+Kisii,primary,public,704
+Kisii,primary,private,267
+Kisii,primary,total,971
+Nyamira,primary,public,408
+Nyamira,primary,private,143
+Nyamira,primary,total,551
+Nairobi,primary,public,205
+Nairobi,primary,private,645
+Nairobi,primary,total,850
+Mombasa,secondary,public,50
+Mombasa,secondary,private,79
+Mombasa,secondary,total,129
+Kwale,secondary,public,91
+Kwale,secondary,private,10
+Kwale,secondary,total,101
+Kilifi,secondary,public,159
+Kilifi,secondary,private,41
+Kilifi,secondary,total,200
+Tana River,secondary,public,33
+Tana River,secondary,private,2
+Tana River,secondary,total,35
+Lamu,secondary,public,27
+Lamu,secondary,private,4
+Lamu,secondary,total,31
+Taita Taveta,secondary,public,87
+Taita Taveta,secondary,private,7
+Taita Taveta,secondary,total,94
+Garissa,secondary,public,35
+Garissa,secondary,private,33
+Garissa,secondary,total,68
+Wajir,secondary,public,53
+Wajir,secondary,private,3
+Wajir,secondary,total,56
+Mandera,secondary,public,57
+Mandera,secondary,private,8
+Mandera,secondary,total,65
+Marsabit,secondary,public,42
+Marsabit,secondary,private,6
+Marsabit,secondary,total,48
+Isiolo,secondary,public,32
+Isiolo,secondary,private,3
+Isiolo,secondary,total,35
+Meru,secondary,public,388
+Meru,secondary,private,22
+Meru,secondary,total,410
+Tharaka Nithi,secondary,public,151
+Tharaka Nithi,secondary,private,9
+Tharaka Nithi,secondary,total,160
+Embu,secondary,public,196
+Embu,secondary,private,13
+Embu,secondary,total,209
+Kitui,secondary,public,443
+Kitui,secondary,private,12
+Kitui,secondary,total,455
+Machakos,secondary,public,368
+Machakos,secondary,private,83
+Machakos,secondary,total,451
+Makueni,secondary,public,390
+Makueni,secondary,private,17
+Makueni,secondary,total,407
+Nyandarua,secondary,public,173
+Nyandarua,secondary,private,31
+Nyandarua,secondary,total,204
+Nyeri,secondary,public,221
+Nyeri,secondary,private,17
+Nyeri,secondary,total,238
+Kirinyaga,secondary,public,153
+Kirinyaga,secondary,private,15
+Kirinyaga,secondary,total,168
+Murang'a,secondary,public,313
+Murang'a,secondary,private,33
+Murang'a,secondary,total,346
+Kiambu,secondary,public,290
+Kiambu,secondary,private,99
+Kiambu,secondary,total,389
+Turkana,secondary,public,57
+Turkana,secondary,private,4
+Turkana,secondary,total,61
+West Pokot,secondary,public,161
+West Pokot,secondary,private,2
+West Pokot,secondary,total,163
+Samburu,secondary,public,44
+Samburu,secondary,private,8
+Samburu,secondary,total,52
+Trans Nzoia,secondary,public,240
+Trans Nzoia,secondary,private,14
+Trans Nzoia,secondary,total,254
+Uasin Gishu,secondary,public,194
+Uasin Gishu,secondary,private,40
+Uasin Gishu,secondary,total,234
+Elgeyo Marakwet,secondary,public,128
+Elgeyo Marakwet,secondary,private,2
+Elgeyo Marakwet,secondary,total,130
+Nandi,secondary,public,239
+Nandi,secondary,private,9
+Nandi,secondary,total,248
+Baringo,secondary,public,176
+Baringo,secondary,private,7
+Baringo,secondary,total,183
+Laikipia,secondary,public,120
+Laikipia,secondary,private,20
+Laikipia,secondary,total,140
+Nakuru,secondary,public,363
+Nakuru,secondary,private,149
+Nakuru,secondary,total,512
+Narok,secondary,public,160
+Narok,secondary,private,17
+Narok,secondary,total,177
+Kajiado,secondary,public,92
+Kajiado,secondary,private,73
+Kajiado,secondary,total,165
+Kericho,secondary,public,241
+Kericho,secondary,private,11
+Kericho,secondary,total,252
+Bomet,secondary,public,286
+Bomet,secondary,private,13
+Bomet,secondary,total,299
+Kakamega,secondary,public,425
+Kakamega,secondary,private,28
+Kakamega,secondary,total,453
+Vihiga,secondary,public,159
+Vihiga,secondary,private,3
+Vihiga,secondary,total,162
+Bungoma,secondary,public,367
+Bungoma,secondary,private,29
+Bungoma,secondary,total,396
+Busia,secondary,public,162
+Busia,secondary,private,7
+Busia,secondary,total,169
+Siaya,secondary,public,242
+Siaya,secondary,private,1
+Siaya,secondary,total,243
+Kisumu,secondary,public,230
+Kisumu,secondary,private,20
+Kisumu,secondary,total,250
+Homa Bay,secondary,public,329
+Homa Bay,secondary,private,23
+Homa Bay,secondary,total,352
+Migori,secondary,public,283
+Migori,secondary,private,33
+Migori,secondary,total,316
+Kisii,secondary,public,359
+Kisii,secondary,private,20
+Kisii,secondary,total,379
+Nyamira,secondary,public,190
+Nyamira,secondary,private,4
+Nyamira,secondary,total,194
+Nairobi,secondary,public,101
+Nairobi,secondary,private,206
+Nairobi,secondary,total,307
