@@ -1,0 +1,7 @@
+duckdb==2.0.1
+geopandas==1.2.1
+jupyter
+mapclassify==2.11.0
+matplotlib==3.11.2
+pandas==3.1.2
+pdfplumber==0.11.11
